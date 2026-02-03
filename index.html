@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日立台メイン側</title>
+    <link rel="stylesheet" href="app/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>日立台メイン側</h1>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <form id="seat-form">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="group-a">A (列数):</label>
+                            <input type="number" id="group-a" name="A" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-b">B (人数):</label>
+                            <input type="number" id="group-b" name="B" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-c">C (人数):</label>
+                            <input type="number" id="group-c" name="C" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-d">D (人数):</label>
+                            <input type="number" id="group-d" name="D" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-e">E (人数):</label>
+                            <input type="number" id="group-e" name="E" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-f">F (人数):</label>
+                            <input type="number" id="group-f" name="F" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-g">G (人数):</label>
+                            <input type="number" id="group-g" name="G" min="0" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label for="group-h">H (人数):</label>
+                            <input type="number" id="group-h" name="H" min="0" value="0">
+                        </div>
+                    </div>
+                    <button type="submit" id="start-btn">席決め開始</button>
+                </form>
+            </section>
+
+            <section class="seat-map-section">
+                <div class="seat-map-container">
+                    <div class="block-label">左ブロック (22列×9段)</div>
+                    <div class="row-labels" id="left-row-labels"></div>
+                    <div id="left-block" class="seat-grid"></div>
+
+                    <div class="block-separator">通路</div>
+
+                    <div id="right-block" class="seat-grid"></div>
+                    <div class="row-labels" id="right-row-labels"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app/api.js"></script>
+    <script src="app/logic.js"></script>
+    <script src="app/app.js"></script>
+</body>
+
+</html>
